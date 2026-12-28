@@ -1,0 +1,225 @@
+recording_id,file,loom_id,hall,recorded_on,recorded_at,technician_label,note
+LV-0001,wav/lv_0001.wav,C-03,C,2026-09-02,07:39,ok - normal,
+LV-0002,wav/lv_0002.wav,C-07,C,2026-09-02,07:42,ok - normal,
+LV-0003,wav/lv_0003.wav,C-04,C,2026-09-02,07:50,Normal,logger battery changed today
+LV-0004,wav/lv_0004.wav,C-06,C,2 Sep 2026,08:00,misalignment,recorded mid-shift
+LV-0005,wav/lv_0005.wav,A-01,A,2026-09-02,08:08,Normal,routine round
+LV-0006,wav/lv_0006.wav,B-08,B,2026-09-02,08:09,,routine round
+LV-0007,wav/lv_0007.wav,C-05,C,02/09/2026,08:15,Misalignment,logger battery changed today
+LV-0008,wav/lv_0008.wav,B-02,B,2026-09-02,09:19,,
+LV-0009,wav/lv_0009.wav,A-04,A,2026-09-02,15:20,Normal,recorded at start of shift
+LV-0010,wav/lv_0010.wav,A-07,A,2026-09-02,15:29,ok - normal,logger battery changed today
+LV-0011,wav/lv_0011.wav,C-08,C,2026-09-02,15:31,ok - normal,recorded at start of shift
+LV-0012,wav/lv_0012.wav,B-06,B,2026-09-02,16:18,mis-alignment,weaver present
+LV-0013,wav/lv_0013.wav,B-04,B,2 Sep 2026,16:35,normal,
+LV-0014,wav/lv_0014.wav,A-03,A,2026-09-02,23:42,normal,
+LV-0015,wav/lv_0015.wav,A-06,A,2026-09-02,23:59,ok - normal,
+LV-0016,wav/lv_0016.wav,B-03,B,2026-09-03,07:14,normal,recorded at start of shift
+LV-0017,wav/lv_0017.wav,A-08,A,2026-09-03,07:37,Normal,recorded mid-shift
+LV-0018,wav/lv_0018.wav,B-01,B,2026-09-03,15:04,normal,routine round
+LV-0019,wav/lv_0019.wav,A-05,A,2026-09-03,16:33,Normal,
+LV-0020,wav/lv_0020.wav,C-01,C,3 Sep 2026,16:36,Belt Slip,
+LV-0021,wav/lv_0021.wav,B-05,B,03/09/2026,16:54,Normal,routine round
+LV-0022,wav/lv_0022.wav,B-07,B,3 Sep 2026,16:54,Normal,weaver present
+LV-0023,wav/lv_0023.wav,C-02,C,2026-09-03,22:11,Misalignment,logger battery changed today
+LV-0024,wav/lv_0024.wav,A-02,A,03/09/2026,22:45,Normal,routine round
+LV-0025,wav/lv_0025.wav,A-04,A,5 Sep 2026,07:07,normal,recorded mid-shift
+LV-0026,wav/lv_0026.wav,C-06,C,2026-09-05,07:52,misaligned,
+LV-0027,wav/lv_0027.wav,C-04,C,2026-09-05,08:13,normal,
+LV-0028,wav/lv_0028.wav,A-03,A,2026-09-05,08:32,normal,
+LV-0029,wav/lv_0029.wav,B-06,B,2026-09-05,09:41,mis-alignment,recorded mid-shift
+LV-0030,wav/lv_0030.wav,B-05,B,5 Sep 2026,15:04,normal,weaver present
+LV-0031,wav/lv_0031.wav,A-08,A,5 Sep 2026,15:28,normal,
+LV-0032,wav/lv_0032.wav,A-06,A,2026-09-05,16:08,normal,
+LV-0033,wav/lv_0033.wav,A-05,A,2026-09-05,16:34,NORMAL ,weaver present
+LV-0034,wav/lv_0034.wav,B-02,B,2026-09-05,22:20,misalignment,
+LV-0035,wav/lv_0035.wav,A-01,A,2026-09-05,23:18,normal,
+LV-0036,wav/lv_0036.wav,B-07,B,06/09/2026,07:05,normal,weaver present
+LV-0037,wav/lv_0037.wav,C-02,C,6 Sep 2026,07:18,misaligned,routine round
+LV-0038,wav/lv_0038.wav,C-01,C,2026-09-06,07:27,normal,
+LV-0039,wav/lv_0039.wav,C-08,C,06/09/2026,08:25,normal,
+LV-0040,wav/lv_0040.wav,B-04,B,2026-09-06,15:27,normal,
+LV-0041,wav/lv_0041.wav,B-08,B,2026-09-06,15:42,ok - normal,recorded at start of shift
+LV-0042,wav/lv_0042.wav,C-05,C,2026-09-06,16:05,misalignment,
+LV-0043,wav/lv_0043.wav,A-02,A,6 Sep 2026,16:27,normal,
+LV-0044,wav/lv_0044.wav,C-03,C,2026-09-06,16:27,normal,
+LV-0045,wav/lv_0045.wav,B-03,B,2026-09-06,22:11,normal,weaver present
+LV-0046,wav/lv_0046.wav,C-07,C,2026-09-06,22:46,belt slipping,weaver present
+LV-0047,wav/lv_0047.wav,A-07,A,6 Sep 2026,23:51,normal,
+LV-0048,wav/lv_0048.wav,B-01,B,06/09/2026,23:55,normal,
+LV-0049,wav/lv_0049.wav,A-03,A,8 Sep 2026,07:03,normal,
+LV-0050,wav/lv_0050.wav,C-06,C,8 Sep 2026,08:48,misaligned,routine round
+LV-0051,wav/lv_0051.wav,A-08,A,8 Sep 2026,09:29,NORMAL ,recorded mid-shift
+LV-0052,wav/lv_0052.wav,B-05,B,2026-09-08,09:39,,
+LV-0053,wav/lv_0053.wav,B-04,B,2026-09-08,09:56,normal,routine round
+LV-0054,wav/lv_0054.wav,A-06,A,2026-09-08,15:27,Normal,routine round
+LV-0055,wav/lv_0055.wav,B-02,B,2026-09-08,16:24,misaligned,recorded at start of shift
+LV-0056,wav/lv_0056.wav,B-01,B,2026-09-08,16:33,Normal,
+LV-0057,wav/lv_0057.wav,C-01,C,08/09/2026,22:47,NORMAL ,routine round
+LV-0058,wav/lv_0058.wav,A-04,A,2026-09-08,23:19,,
+LV-0059,wav/lv_0059.wav,A-02,A,2026-09-08,23:34,normal,
+LV-0060,wav/lv_0060.wav,A-01,A,2026-09-09,07:27,Normal,
+LV-0061,wav/lv_0061.wav,B-06,B,2026-09-09,08:35,misalignment,
+LV-0062,wav/lv_0062.wav,A-07,A,09/09/2026,08:55,Normal,
+LV-0063,wav/lv_0063.wav,C-04,C,09/09/2026,08:59,normal,routine round
+LV-0064,wav/lv_0064.wav,C-05,C,2026-09-09,08:59,misaligned,routine round
+LV-0065,wav/lv_0065.wav,C-08,C,2026-09-09,09:15,Normal,
+LV-0066,wav/lv_0066.wav,C-07,C,2026-09-09,15:08,belt slipping,
+LV-0067,wav/lv_0067.wav,C-02,C,2026-09-09,16:03,mis-alignment,
+LV-0068,wav/lv_0068.wav,B-07,B,2026-09-09,16:07,normal,recorded mid-shift
+LV-0069,wav/lv_0069.wav,A-05,A,9 Sep 2026,22:19,normal,
+LV-0070,wav/lv_0070.wav,B-08,B,2026-09-09,22:30,ok - normal,
+LV-0071,wav/lv_0071.wav,C-03,C,09/09/2026,22:55,NORMAL ,
+LV-0072,wav/lv_0072.wav,B-03,B,2026-09-09,23:31,Normal,recorded mid-shift
+LV-0073,wav/lv_0073.wav,A-06,A,2026-09-11,07:06,normal,
+LV-0074,wav/lv_0074.wav,C-07,C,11 Sep 2026,08:48,normal,
+LV-0075,wav/lv_0075.wav,A-03,A,2026-09-11,08:57,normal,
+LV-0076,wav/lv_0076.wav,B-04,B,2026-09-11,09:00,normal,
+LV-0077,wav/lv_0077.wav,C-08,C,2026-09-11,09:43,normal,
+LV-0078,wav/lv_0078.wav,C-04,C,2026-09-11,15:04,normal,
+LV-0079,wav/lv_0079.wav,C-06,C,11 Sep 2026,15:10,Misalignment,
+LV-0080,wav/lv_0080.wav,B-03,B,11/09/2026,15:47,NORMAL ,
+LV-0081,wav/lv_0081.wav,C-03,C,2026-09-11,22:33,NORMAL ,recorded at start of shift
+LV-0082,wav/lv_0082.wav,B-07,B,11/09/2026,22:44,NORMAL ,logger battery changed today
+LV-0083,wav/lv_0083.wav,B-08,B,2026-09-11,23:17,bearing-wear,recorded mid-shift
+LV-0084,wav/lv_0084.wav,A-07,A,2026-09-11,23:42,normal,routine round
+LV-0085,wav/lv_0085.wav,B-06,B,2026-09-11,23:51,misaligned,
+LV-0086,wav/lv_0086.wav,B-02,B,2026-09-12,07:13,misalignment,
+LV-0087,wav/lv_0087.wav,B-05,B,12/09/2026,07:26,belt slip,weaver present
+LV-0088,wav/lv_0088.wav,A-08,A,12/09/2026,07:52,normal,logger battery changed today
+LV-0089,wav/lv_0089.wav,C-05,C,2026-09-12,08:32,misaligned,
+LV-0090,wav/lv_0090.wav,C-02,C,12/09/2026,09:38,mis-alignment,recorded mid-shift
+LV-0091,wav/lv_0091.wav,A-05,A,2026-09-12,15:56,normal,recorded at start of shift
+LV-0092,wav/lv_0092.wav,A-02,A,2026-09-12,16:03,normal,
+LV-0093,wav/lv_0093.wav,A-04,A,2026-09-12,16:27,Normal,
+LV-0094,wav/lv_0094.wav,B-01,B,2026-09-12,16:30,Normal,
+LV-0095,wav/lv_0095.wav,A-01,A,2026-09-12,22:38,belt_slip,
+LV-0096,wav/lv_0096.wav,C-01,C,2026-09-12,23:04,belt slip,
+LV-0097,wav/lv_0097.wav,C-05,C,14/09/2026,07:32,mis-alignment,weaver present
+LV-0098,wav/lv_0098.wav,A-05,A,2026-09-14,08:14,normal,recorded at start of shift
+LV-0099,wav/lv_0099.wav,C-03,C,2026-09-14,08:37,ok - normal,routine round
+LV-0100,wav/lv_0100.wav,A-04,A,2026-09-14,08:57,normal,
+LV-0101,wav/lv_0101.wav,A-08,A,2026-09-14,09:32,Normal,recorded mid-shift
+LV-0102,wav/lv_0102.wav,A-03,A,2026-09-14,15:46,NORMAL ,weaver present
+LV-0103,wav/lv_0103.wav,A-02,A,2026-09-14,15:51,normal,recorded mid-shift
+LV-0104,wav/lv_0104.wav,A-01,A,2026-09-14,15:52,,weaver present
+LV-0105,wav/lv_0105.wav,A-06,A,14 Sep 2026,16:56,Normal,weaver present
+LV-0106,wav/lv_0106.wav,B-04,B,14/09/2026,22:20,Bearing Wear,
+LV-0107,wav/lv_0107.wav,C-06,C,14 Sep 2026,23:40,misaligned,
+LV-0108,wav/lv_0108.wav,B-02,B,2026-09-14,23:54,mis-alignment,recorded mid-shift
+LV-0109,wav/lv_0109.wav,C-07,C,2026-09-15,07:02,belt slip,weaver present
+LV-0110,wav/lv_0110.wav,C-08,C,2026-09-15,07:02,ok - normal,
+LV-0111,wav/lv_0111.wav,C-04,C,2026-09-15,07:03,belt slipping,
+LV-0112,wav/lv_0112.wav,B-03,B,2026-09-15,07:08,Bearing Wear,
+LV-0113,wav/lv_0113.wav,C-02,C,2026-09-15,07:35,misalignment,
+LV-0114,wav/lv_0114.wav,B-08,B,2026-09-15,09:25,Bearing Wear,logger battery changed today
+LV-0115,wav/lv_0115.wav,B-07,B,2026-09-15,15:37,normal,
+LV-0116,wav/lv_0116.wav,A-07,A,2026-09-15,16:29,normal,routine round
+LV-0117,wav/lv_0117.wav,B-05,B,2026-09-15,22:44,belt_slip,
+LV-0118,wav/lv_0118.wav,B-06,B,2026-09-15,22:49,misalignment,
+LV-0119,wav/lv_0119.wav,B-01,B,2026-09-15,23:16,bearing_wear,weaver present
+LV-0120,wav/lv_0120.wav,C-01,C,2026-09-15,23:49,NORMAL ,logger battery changed today
+LV-0121,wav/lv_0121.wav,A-08,A,2026-09-17,07:15,ok - normal,
+LV-0122,wav/lv_0122.wav,A-02,A,17 Sep 2026,08:46,bearing-wear,weaver present
+LV-0123,wav/lv_0123.wav,C-04,C,2026-09-17,09:04,belt_slip,recorded mid-shift
+LV-0124,wav/lv_0124.wav,A-04,A,17 Sep 2026,09:05,normal,
+LV-0125,wav/lv_0125.wav,B-02,B,17 Sep 2026,09:53,normal,recorded mid-shift
+LV-0126,wav/lv_0126.wav,C-02,C,17 Sep 2026,15:15,mis-alignment,
+LV-0127,wav/lv_0127.wav,C-05,C,2026-09-17,15:27,misalignment,routine round
+LV-0128,wav/lv_0128.wav,B-03,B,2026-09-17,15:32,bearing-wear,
+LV-0129,wav/lv_0129.wav,A-01,A,17 Sep 2026,15:36,belt slipping,weaver present
+LV-0130,wav/lv_0130.wav,A-03,A,2026-09-17,15:40,normal,
+LV-0131,wav/lv_0131.wav,C-07,C,2026-09-17,16:34,Normal,
+LV-0132,wav/lv_0132.wav,B-04,B,2026-09-17,22:33,Bearing Wear,
+LV-0133,wav/lv_0133.wav,B-07,B,2026-09-17,22:57,bearing_wear,routine round
+LV-0134,wav/lv_0134.wav,B-05,B,2026-09-17,23:19,belt slipping,
+LV-0135,wav/lv_0135.wav,C-01,C,2026-09-17,23:26,Belt Slip,weaver present
+LV-0136,wav/lv_0136.wav,C-03,C,18/09/2026,07:01,normal,recorded mid-shift
+LV-0137,wav/lv_0137.wav,A-07,A,18/09/2026,07:28,NORMAL ,routine round
+LV-0138,wav/lv_0138.wav,C-06,C,2026-09-18,09:01,mis-alignment,
+LV-0139,wav/lv_0139.wav,B-08,B,18/09/2026,15:15,BRG WEAR,
+LV-0140,wav/lv_0140.wav,A-06,A,2026-09-18,16:15,normal,recorded at start of shift
+LV-0141,wav/lv_0141.wav,A-05,A,18 Sep 2026,16:21,normal,weaver present
+LV-0142,wav/lv_0142.wav,C-08,C,2026-09-18,16:25,ok - normal,
+LV-0143,wav/lv_0143.wav,B-01,B,2026-09-18,16:58,bearing_wear,
+LV-0144,wav/lv_0144.wav,B-06,B,18 Sep 2026,22:35,mis-alignment,
+LV-0145,wav/lv_0145.wav,B-04,B,2026-09-21,07:11,bearing-wear,weaver present
+LV-0146,wav/lv_0146.wav,A-01,A,2026-09-21,07:33,normal,
+LV-0147,wav/lv_0147.wav,B-07,B,2026-09-21,07:35,bearing wear,recorded at start of shift
+LV-0148,wav/lv_0148.wav,C-01,C,2026-09-21,07:38,belt_slip,weaver present
+LV-0149,wav/lv_0149.wav,A-03,A,2026-09-21,08:23,normal,weaver present
+LV-0150,wav/lv_0150.wav,C-07,C,2026-09-21,08:35,Normal,
+LV-0151,wav/lv_0151.wav,C-04,C,2026-09-21,09:52,normal,recorded at start of shift
+LV-0152,wav/lv_0152.wav,B-02,B,2026-09-21,15:50,NORMAL ,
+LV-0153,wav/lv_0153.wav,C-05,C,2026-09-21,15:51,normal,
+LV-0154,wav/lv_0154.wav,C-03,C,21 Sep 2026,16:20,normal,
+LV-0155,wav/lv_0155.wav,A-08,A,2026-09-21,16:25,Normal,weaver present
+LV-0156,wav/lv_0156.wav,B-05,B,2026-09-21,22:00,Belt Slip,
+LV-0157,wav/lv_0157.wav,A-06,A,2026-09-22,07:33,normal,recorded mid-shift
+LV-0158,wav/lv_0158.wav,C-08,C,2026-09-22,08:38,ok - normal,
+LV-0159,wav/lv_0159.wav,A-05,A,22 Sep 2026,08:53,NORMAL ,
+LV-0160,wav/lv_0160.wav,C-02,C,2026-09-22,09:02,normal,weaver present
+LV-0161,wav/lv_0161.wav,A-04,A,2026-09-22,09:45,NORMAL ,logger battery changed today
+LV-0162,wav/lv_0162.wav,B-03,B,2026-09-22,09:56,bearing_wear,
+LV-0163,wav/lv_0163.wav,A-02,A,22/09/2026,15:35,BRG WEAR,recorded mid-shift
+LV-0164,wav/lv_0164.wav,C-06,C,22 Sep 2026,15:54,misalignment,
+LV-0165,wav/lv_0165.wav,B-08,B,22/09/2026,16:31,bearing_wear,routine round
+LV-0166,wav/lv_0166.wav,B-06,B,22 Sep 2026,22:12,Misalignment,weaver present
+LV-0167,wav/lv_0167.wav,A-07,A,22 Sep 2026,23:56,normal,weaver present
+LV-0168,wav/lv_0168.wav,B-01,B,22/09/2026,23:56,bearing-wear,
+LV-0169,wav/lv_0169.wav,C-05,C,2026-09-24,07:26,ok - normal,recorded at start of shift
+LV-0170,wav/lv_0170.wav,B-03,B,2026-09-24,08:07,bearing_wear,weaver present
+LV-0171,wav/lv_0171.wav,A-04,A,24/09/2026,08:17,normal,recorded at start of shift
+LV-0172,wav/lv_0172.wav,A-05,A,2026-09-24,08:17,Normal,
+LV-0173,wav/lv_0173.wav,C-06,C,2026-09-24,08:32,normal,recorded mid-shift
+LV-0174,wav/lv_0174.wav,B-02,B,24 Sep 2026,08:45,ok - normal,
+LV-0175,wav/lv_0175.wav,B-07,B,2026-09-24,09:00,BRG WEAR,
+LV-0176,wav/lv_0176.wav,B-04,B,2026-09-24,16:47,bearing_wear,
+LV-0177,wav/lv_0177.wav,C-01,C,2026-09-24,22:24,belt slipping,logger battery changed today
+LV-0178,wav/lv_0178.wav,C-08,C,2026-09-24,22:49,NORMAL ,weaver present
+LV-0179,wav/lv_0179.wav,B-01,B,24 Sep 2026,23:06,BRG WEAR,
+LV-0180,wav/lv_0180.wav,A-02,A,2026-09-24,23:16,,
+LV-0181,wav/lv_0181.wav,B-08,B,2026-09-24,23:20,bearing_wear,
+LV-0182,wav/lv_0182.wav,C-04,C,25 Sep 2026,08:15,belt_slip,routine round
+LV-0183,wav/lv_0183.wav,A-08,A,2026-09-25,08:47,NORMAL ,logger battery changed today
+LV-0184,wav/lv_0184.wav,A-03,A,25 Sep 2026,09:52,Normal,
+LV-0185,wav/lv_0185.wav,C-02,C,2026-09-25,09:57,normal,
+LV-0186,wav/lv_0186.wav,A-06,A,25/09/2026,15:21,Normal,recorded mid-shift
+LV-0187,wav/lv_0187.wav,C-03,C,2026-09-25,15:44,normal,
+LV-0188,wav/lv_0188.wav,C-07,C,2026-09-25,16:18,normal,routine round
+LV-0189,wav/lv_0189.wav,B-05,B,2026-09-25,22:06,ok - normal,weaver present
+LV-0190,wav/lv_0190.wav,A-01,A,2026-09-25,23:15,belt slipping,
+LV-0191,wav/lv_0191.wav,A-07,A,25 Sep 2026,23:33,ok - normal,routine round
+LV-0192,wav/lv_0192.wav,B-06,B,2026-09-25,23:35,normal,recorded mid-shift
+LV-0193,wav/lv_0193.wav,B-04,B,2026-09-28,09:16,bearing wear,
+LV-0194,wav/lv_0194.wav,B-05,B,2026-09-28,15:37,belt_slip,recorded mid-shift
+LV-0195,wav/lv_0195.wav,A-02,A,2026-09-28,15:42,bearing_wear,weaver present
+LV-0196,wav/lv_0196.wav,C-07,C,2026-09-28,16:08,belt slipping,logger battery changed today
+LV-0197,wav/lv_0197.wav,C-08,C,2026-09-28,16:35,normal,
+LV-0198,wav/lv_0198.wav,C-05,C,2026-09-28,22:15,normal,recorded mid-shift
+LV-0199,wav/lv_0199.wav,C-04,C,2026-09-28,23:30,belt_slip,recorded at start of shift
+LV-0200,wav/lv_0200.wav,C-02,C,2026-09-28,23:49,ok - normal,
+LV-0201,wav/lv_0201.wav,A-06,A,2026-09-29,08:56,normal,
+LV-0202,wav/lv_0202.wav,C-01,C,2026-09-29,09:29,ok - normal,weaver present
+LV-0203,wav/lv_0203.wav,B-03,B,2026-09-29,09:41,BRG WEAR,recorded at start of shift
+LV-0204,wav/lv_0204.wav,B-01,B,2026-09-29,09:59,Bearing Wear,
+LV-0205,wav/lv_0205.wav,B-06,B,2026-09-29,15:10,ok - normal,
+LV-0206,wav/lv_0206.wav,A-05,A,29/09/2026,15:29,normal,
+LV-0207,wav/lv_0207.wav,A-01,A,2026-09-29,16:12,belt slip,
+LV-0208,wav/lv_0208.wav,A-04,A,2026-09-29,16:18,ok - normal,
+LV-0209,wav/lv_0209.wav,C-03,C,29 Sep 2026,16:20,normal,recorded mid-shift
+LV-0210,wav/lv_0210.wav,A-07,A,2026-09-29,16:28,normal,
+LV-0211,wav/lv_0211.wav,C-06,C,2026-09-29,16:29,normal,recorded mid-shift
+LV-0212,wav/lv_0212.wav,A-03,A,2026-09-29,16:32,normal,recorded at start of shift
+LV-0213,wav/lv_0213.wav,B-02,B,29 Sep 2026,16:55,normal,
+LV-0214,wav/lv_0214.wav,A-08,A,29 Sep 2026,23:25,Normal,
+LV-0215,wav/lv_0215.wav,B-08,B,2026-09-29,23:51,Bearing Wear,routine round
+LV-0216,wav/lv_0216.wav,B-07,B,2026-09-29,23:57,Bearing Wear,
+LV-0217,wav/lv_0217.wav,B-05,B,2026-09-21,22:00,Belt Slip,
+LV-0218,wav/lv_0218.wav,A-02,A,22/09/2026,15:35,bearing_wear,
+LV-0219,wav/lv_0219.wav,C-04,C,2026-09-02,07:50,normal,
+LV-0220,wav/lv_0220.wav,C-02,C,17 Sep 2026,15:15,Misalignment,
+LV-0221,wav/lv_0221.wav,A-08,A,2026-09-03,07:37,Normal,
+LV-0222,wav/lv_0222.wav,B-04,B,2026-09-17,22:33,bearing_wear,
+LV-0223,wav/lv_0223.wav,A-02,A,2026-09-29,10:15,normal,upload pending
+LV-0224,wav/lv_0224.wav,C-04,C,2026-09-29,10:15,normal,upload pending
